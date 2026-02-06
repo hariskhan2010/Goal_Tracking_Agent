@@ -1,0 +1,29 @@
+{
+  "name": "goal-tracking-agent",
+  "version": "1.0.0",
+  "description": "A conversational agent that tracks goals and monitors progress through natural language interactions.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "goal-tracking",
+    "conversational-agent",
+    "ai",
+    "gemini",
+    "productivity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.1.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}

@@ -1,0 +1,3 @@
+@echo off
+echo Starting Goal Tracking Agent...
+node server.js

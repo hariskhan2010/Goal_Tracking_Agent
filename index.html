@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goal Tracking Agent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Goal Tracking Agent</h1>
+            <p>Track your goals and check progress via conversation</p>
+        </header>
+
+        <div class="chat-container">
+            <div class="chat-history" id="chatHistory">
+                <div class="message bot-message">
+                    <h3>Agent:</h3>
+                    <p>Hello! I'm your Goal Tracking Assistant. How can I help you with your goals today?</p>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <textarea
+                    id="userInput"
+                    placeholder="Type your message here (e.g., 'Create a new goal to exercise daily', 'How am I progressing?', etc.)"
+                    rows="3"
+                ></textarea>
+                <button id="sendButton">Send</button>
+            </div>
+        </div>
+
+        <div class="goals-section">
+            <h2>Your Goals</h2>
+            <div id="goalsList">
+                <!-- Goals will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="reliable-script.js"></script>
+</body>
+</html>
